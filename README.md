@@ -23,9 +23,9 @@
 
 ## About me
 
-Hey, I'm **Andre Nascimento** — better known online as **Shirou** or **ShirouTheWolfy** 🐺. I'm a **Computer Science** student and hands-on tech enthusiast fascinated by how computing works across every single layer, from bare-metal PC hardware and low-level microcontrollers up to distributed cloud infrastructure and Artificial Intelligence.
+Hey, I'm **Andre Nascimento**, also known online as **Shirou** or **ShirouTheWolfy** 🐺. I'm a **Computer Science** student interested in how computing works at every level, from PC hardware and microcontrollers to cloud infrastructure and Artificial Intelligence.
 
-I have a deep passion for understanding systems from the inside out rather than treating technology as a black box. Whether I'm assembling and troubleshooting desktop hardware, turning my own workstation into a self-hosted homelab to run game servers, wiring sensor prototypes, or diving into **GDG (Google Developer Groups)** learning tracks on **Cloud** and **AI**, I learn best by building, breaking, and tuning real environments. Outside of code and hardware tinkering, I spend time managing and hanging out with my Discord community, **Shirou Stash**.
+I prefer understanding how systems work instead of treating technology as a black box. I learn by building and testing real setups: troubleshooting desktop hardware, using my own PC as a homelab for game servers, assembling sensor prototypes, and following **GDG (Google Developer Groups)** learning tracks in **Cloud** and **AI**. I also help manage and take part in my Discord community, **Shirou Stash**.
 
 ## Core interests
 
@@ -35,21 +35,21 @@ I have a deep passion for understanding systems from the inside out rather than 
       <br />
       <img src="https://img.shields.io/badge/01-HOMELAB%20%26%20CLOUD-4f46e5?style=for-the-badge&labelColor=1f2937" />
       <br /><br />
-      Transforming personal hardware into reliable self-hosted homelabs, managing Oracle Cloud (OCI) VPS instances, configuring port forwarding, and building secure mesh networks with Tailscale, ZeroTier, and Ngrok.
+      Running self-hosted services on personal hardware, managing Oracle Cloud (OCI) VPS instances, configuring port forwarding, and experimenting with mesh networks and tunnels such as Tailscale, ZeroTier, and Ngrok.
       <br /><br />
     </td>
     <td width="33%" align="center" valign="top">
       <br />
       <img src="https://img.shields.io/badge/02-HARDWARE%20%26%20EMBEDDED-4f46e5?style=for-the-badge&labelColor=1f2937" />
       <br /><br />
-      PC hardware architecture, component selection, assembly, and diagnostics alongside microcontroller prototyping, real-time sensor telemetry, robotics logic, and web-based monitoring dashboards.
+      Working with PC components, assembly, and diagnostics, as well as microcontroller prototypes, sensor telemetry, robotics logic, and web-based monitoring dashboards.
       <br /><br />
     </td>
     <td width="33%" align="center" valign="top">
       <br />
       <img src="https://img.shields.io/badge/03-DEV%20%26%20AI%20EXPLORATION-4f46e5?style=for-the-badge&labelColor=1f2937" />
       <br /><br />
-      Developing full-stack web interfaces, relational databases with MySQL, Python automation scripts, and cross-platform mobile apps with React and Expo Go while exploring practical AI workflows.
+      Building web interfaces, working with MySQL databases, writing Python automation scripts, and exploring cross-platform mobile development with React and Expo Go, alongside practical AI workflows.
       <br /><br />
     </td>
   </tr>
@@ -59,10 +59,10 @@ I have a deep passion for understanding systems from the inside out rather than 
 
 | Domain | What I work with & explore |
 | :--- | :--- |
-| **Homelab, Cloud & Networking** | Repurposing my own PC into a bare-metal homelab to host dedicated multiplayer environments (such as my custom Vanilla++ Minecraft server, *Shirou Stash*). Experienced in exposing local services safely to the internet using Oracle Cloud VPS port forwarding, reverse tunneling, and mesh VPN overlays like Tailscale, ZeroTier, and Ngrok. |
-| **PC Hardware & System Architecture** | Practical experience with custom PC assembly, hardware diagnostics, thermal and airflow planning, and system-level troubleshooting — understanding how physical components interact with the OS and workloads. |
-| **Embedded Systems, Robotics & IoT** | Designing and programming interactive hardware prototypes using Arduino and ESP32 microcontrollers. Experienced in integrating environmental and ultrasonic sensors, servo actuators, and alert mechanisms, as well as streaming telemetry data (such as indoor air quality and CO₂ metrics) onto live web interfaces to visualize real-world impact. |
-| **Full-Stack Web, Scripting & Mobile** | Building functional web interfaces and backend logic using HTML5, CSS3, JavaScript, Node.js, and MySQL. Experienced in foundational Python programming and experimenting with cross-platform mobile app development using React and Expo Go. |
+| **Homelab, Cloud & Networking** | Using my own PC as a homelab to host multiplayer services, including my Vanilla++ Minecraft server, *Shirou Stash*. I work with Oracle Cloud VPS port forwarding, reverse tunnels, and mesh VPN tools such as Tailscale, ZeroTier, and Ngrok to make local services accessible. |
+| **PC Hardware & System Architecture** | Hands-on work with custom PC assembly, hardware diagnostics, thermal and airflow planning, and system troubleshooting. I’m interested in how hardware components interact with the operating system and its workloads. |
+| **Embedded Systems, Robotics & IoT** | Building and programming hardware prototypes with Arduino and ESP32 microcontrollers. My projects involve environmental and ultrasonic sensors, servo actuators, alert mechanisms, and sending telemetry data, such as indoor air quality and CO₂ metrics, to web interfaces. |
+| **Full-Stack Web, Scripting & Mobile** | Developing web interfaces and backend features with HTML5, CSS3, JavaScript, Node.js, and MySQL. I also work with Python fundamentals and explore cross-platform mobile development using React and Expo Go. |
 
 ## Technologies & tools I play with
 
@@ -102,13 +102,13 @@ I have a deep passion for understanding systems from the inside out rather than 
 
 ## Community & continuous learning
 
-Everything I build stems from curiosity, experimentation, and the drive to connect low-level hardware knowledge with modern software and cloud infrastructure. Alongside my Computer Science studies, I actively participate in **GDG (Google Developer Groups)** sessions and follow technical learning tracks focused on **Oracle Cloud Infrastructure (OCI)** and **Artificial Intelligence**. 
+My projects are driven by curiosity and hands-on learning. Alongside my Computer Science studies, I take part in **GDG (Google Developer Groups)** sessions and follow learning tracks focused on **Oracle Cloud Infrastructure (OCI)** and **Artificial Intelligence**. 
 
-Whether I'm configuring network routes for a self-hosted server, assembling a desktop rig, or prototyping a sensor circuit from scratch, I'm always looking for the next technical rabbit hole to explore.
+My current interests include configuring networks for self-hosted services, assembling and troubleshooting PCs, and building sensor prototypes. I use each project to learn something new and improve my practical skills.
 
 ## Hang out & connect
 
-Want to talk about homelabs, PC builds, embedded systems, code, or gaming? Feel free to hop into my Discord server or check out my repositories:
+For discussions about homelabs, PC hardware, embedded systems, programming, or gaming, visit my Discord community or explore my repositories:
 
 | I want to | Where to go |
 | :--- | :--- |
