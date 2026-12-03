@@ -1,5 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e1b4b,50:3730a3,100:4f46e5&amp;height=200&amp;section=header&amp;text=Shirou%20%7C%20ShirouTheWolfy&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Homelab%20%26%20Cloud%20%7C%20Embedded%20Systems%20%7C%20Hardware%20%26%20AI&amp;descAlignY=60&amp;descSize=16" width="100%" alt="Shirou | ShirouTheWolfy" />
+
+```text
+ ____  _     _                   _____ _         __        __    _  _       
+ / ___|| |__ (_)_ __ ___  _   _  |_   _| |__   ___\ \      / /__ | |/ _|_   _ 
+ \___ \| '_ \| | '__/ _ \| | | |   | | | '_ \ / _ \ \ /\ / / _ \| | |_| | | |
+  ___) | | | | | | | (_) | |_| |   | | | | | |  __/\ V  V / (_) | |  _| |_| |
+ |____/|_| |_|_|_|  \___/ \__,_|   |_| |_| |_|\___| \_/\_/ \___/|_|_|  \__, |
+                                                                       |___/ 
+```
+
 </div>
 
 <p align="center">
@@ -111,5 +120,14 @@ Want to talk about homelabs, PC builds, embedded systems, code, or gaming? Feel 
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e1b4b,50:3730a3,100:4f46e5&amp;height=100&amp;section=footer" width="100%" alt="Footer" />
+
+```text
+ ____  _     _                   _____ _         __        __    _  _       
+ / ___|| |__ (_)_ __ ___  _   _  |_   _| |__   ___\ \      / /__ | |/ _|_   _ 
+ \___ \| '_ \| | '__/ _ \| | | |   | | | '_ \ / _ \ \ /\ / / _ \| | |_| | | |
+  ___) | | | | | | | (_) | |_| |   | | | | | |  __/\ V  V / (_) | |  _| |_| |
+ |____/|_| |_|_|_|  \___/ \__,_|   |_| |_| |_|\___| \_/\_/ \___/|_|_|  \__, |
+                                                                       |___/ 
+```
+
 </div>
