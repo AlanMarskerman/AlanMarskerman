@@ -1,108 +1,115 @@
 <div align="center">
-
-```text
-  ____  _     _                   _____ _         __        __    _  _       
- / ___|| |__ (_)_ __ ___  _   _  |_   _| |__   ___\ \      / /__ | |/ _|_   _ 
- \___ \| '_ \| | '__/ _ \| | | |   | | | '_ \ / _ \ \ /\ / / _ \| | |_| | | |
-  ___) | | | | | | | (_) | |_| |   | | | | | |  __/\ V  V / (_) | |  _| |_| |
- |____/|_| |_|_|_|  \___/ \__,_|   |_| |_| |_|\___| \_/\_/ \___/|_|_|  \__, |
-                                                                       |___/ 
-```
-
-**Computer Science Student • Robotics Instructor • Homelab & Hardware Enthusiast**
-
-<a href="https://github.com/AlanMarskerman">
-  <img src="https://img.shields.io/badge/GitHub-AlanMarskerman-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/andré-luiz-0b058a266/">
-  <img src="https://img.shields.io/badge/LinkedIn-André%20Luiz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://discord.me/shirou-stash">
-  <img src="https://img.shields.io/badge/Discord-Shirou%20Stash-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3730a3,100:4f46e5&height=200&section=header&text=Shirou%20%7C%20ShirouTheWolfy&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Homelab%20%26%20Cloud%20%7C%20Embedded%20Systems%20%7C%20Hardware%20%26%20AI&descAlignY=60&descSize=16" width="100%" />
 </div>
 
----
+<p align="center">
+  <a href="https://github.com/AlanMarskerman">
+    <img src="https://img.shields.io/badge/GITHUB-ALANMARSKERMAN-4f46e5?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2937" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/SCIENCE%20OF%20COMPUTING-ENTHUSIAST-4f46e5?style=for-the-badge&labelColor=1f2937" alt="Science of Computing" />
+  <a href="https://discord.me/shirou-stash">
+    <img src="https://img.shields.io/badge/SERVER-SHIROU%20STASH-4f46e5?style=for-the-badge&logo=discord&logoColor=white&labelColor=1f2937" alt="Discord Server" />
+  </a>
+</p>
 
-### 👋 About Me
+## About me
 
-Hey! I'm **André** (known online as **Shirou** or **ShirouTheWolfy**), a Computer Science student at **UniCEUG** and a Robotics Instructor at **MyRobot Goiânia**. I love understanding technology from the physical hardware all the way up to cloud infrastructure—whether building custom PCs, running a bare-metal homelab, or writing code.
+Hey, I'm **Andre Nascimento** — better known online as **Shirou** or **ShirouTheWolfy** 🐺. I'm a **Computer Science** student and hands-on tech enthusiast fascinated by how computing works across every single layer, from bare-metal PC hardware and low-level microcontrollers up to distributed cloud infrastructure and Artificial Intelligence.
 
-Outside of classes and teaching robotics, I spend my time gaming, lifting weights, managing my Discord community (**Shirou Stash**), and exploring Cloud and AI tracks with **GDG (Google Developer Groups)**.
+I have a deep passion for understanding systems from the inside out rather than treating technology as a black box. Whether I'm assembling and troubleshooting desktop hardware, turning my own workstation into a self-hosted homelab to run game servers, wiring sensor prototypes, or diving into **GDG (Google Developer Groups)** learning tracks on **Cloud** and **AI**, I learn best by building, breaking, and tuning real environments. Outside of code and hardware tinkering, I spend time managing and hanging out with my Discord community, **Shirou Stash**.
 
----
-
-### `whoami` — Dual Mode
+## Core interests
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🐺 Enthusiast & Community</h4>
-      <ul>
-        <li><strong>Identity:</strong> Shirou / ShirouTheWolfy (20y 🇧🇷🇺🇸)</li>
-        <li><strong>Community:</strong> Founder & host at <a href="https://discord.me/shirou-stash">Shirou Stash</a></li>
-        <li><strong>Lifestyle:</strong> Gym Wolf, gaming, custom PC builds & tinkering</li>
-        <li><strong>Exploring:</strong> Cloud architecture, AI tracks (GDG) & self-hosting</li>
-      </ul>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/01-HOMELAB%20%26%20CLOUD-4f46e5?style=for-the-badge&labelColor=1f2937" />
+      <br /><br />
+      Transforming personal hardware into reliable self-hosted homelabs, managing Oracle Cloud (OCI) VPS instances, configuring port forwarding, and building secure mesh networks with Tailscale, ZeroTier, and Ngrok.
+      <br /><br />
     </td>
-    <td width="50%" valign="top">
-      <h4>💻 Engineering & Tech</h4>
-      <ul>
-        <li><strong>Academics:</strong> Computer Science Undergrad @ UniCEUG</li>
-        <li><strong>Role:</strong> Robotics Instructor @ MyRobot Goiânia</li>
-        <li><strong>Focus:</strong> Homelab, Networking, Embedded Systems & Full-Stack</li>
-        <li><strong>Languages:</strong> Portuguese (Native) • English (Basic / Technical)</li>
-      </ul>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/02-HARDWARE%20%26%20EMBEDDED-4f46e5?style=for-the-badge&labelColor=1f2937" />
+      <br /><br />
+      PC hardware architecture, component selection, assembly, and diagnostics alongside microcontroller prototyping, real-time sensor telemetry, robotics logic, and web-based monitoring dashboards.
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/03-DEV%20%26%20AI%20EXPLORATION-4f46e5?style=for-the-badge&labelColor=1f2937" />
+      <br /><br />
+      Developing full-stack web interfaces, relational databases with MySQL, Python automation scripts, and cross-platform mobile apps with React and Expo Go while exploring practical AI workflows.
+      <br /><br />
     </td>
   </tr>
 </table>
 
----
+## Applied domains & hands-on experience
 
-### ⚙️ Engineering & Applied Domains
+| Domain | What I work with & explore |
+| :--- | :--- |
+| **Homelab, Cloud & Networking** | Repurposing my own PC into a bare-metal homelab to host dedicated multiplayer environments (such as my custom Vanilla++ Minecraft server, *Shirou Stash*). Experienced in exposing local services safely to the internet using Oracle Cloud VPS port forwarding, reverse tunneling, and mesh VPN overlays like Tailscale, ZeroTier, and Ngrok. |
+| **PC Hardware & System Architecture** | Practical experience with custom PC assembly, hardware diagnostics, thermal and airflow planning, and system-level troubleshooting — understanding how physical components interact with the OS and workloads. |
+| **Embedded Systems, Robotics & IoT** | Designing and programming interactive hardware prototypes using Arduino and ESP32 microcontrollers. Experienced in integrating environmental and ultrasonic sensors, servo actuators, and alert mechanisms, as well as streaming telemetry data (such as indoor air quality and CO₂ metrics) onto live web interfaces to visualize real-world impact. |
+| **Full-Stack Web, Scripting & Mobile** | Building functional web interfaces and backend logic using HTML5, CSS3, JavaScript, Node.js, and MySQL. Experienced in foundational Python programming and experimenting with cross-platform mobile app development using React and Expo Go. |
 
-* **🖥️ Homelab & Hybrid Cloud:** Turned a personal desktop into a bare-metal homelab to host dedicated Minecraft (*Vanilla++*) servers, routing traffic securely via an **Oracle Cloud (OCI) VPS**, port forwarding, and mesh networks (**Tailscale, ZeroTier, Ngrok**).
-* **🔧 PC Hardware & Assembly:** Custom desktop building from bare components, hardware compatibility planning, BIOS/UEFI configuration, OS installation, and component-level diagnostics.
-* **🌐 Networking & Telecom:** Hands-on troubleshooting with TCP/IP, DNS, DHCP, static IP reservations, NAT/port forwarding, Wi-Fi tuning, and fiber-optic (FTTB/OLT) incident support alongside NOC teams.
-* **🔌 Embedded Systems & IoT:** Microcontroller prototyping (**Arduino / ESP32**) in **C** and **Python**, connecting environmental sensors ($CO_2$, temperature, humidity) and proximity sensors to automated alert systems and web dashboards.
-* **🚀 Web & Mobile Development:** Building responsive web interfaces, backend APIs, relational databases, and cross-platform mobile apps with **JavaScript, Node.js, React, Expo Go, HTML5, CSS3, and MySQL**.
+## Technologies & tools I play with
 
----
+### Cloud, homelab & networking
 
-### 🛠️ Tech Stack & Tooling
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,git,github" alt="Infrastructure Icons" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/HOMELAB-SELF--HOSTING%20%26%20PORT%20FORWARDING-4f46e5?style=for-the-badge&labelColor=1f2937" />
+  <img src="https://img.shields.io/badge/ORACLE%20CLOUD-OCI%20%26%20VPS-F80000?style=for-the-badge&logo=oracle&logoColor=white&labelColor=1f2937" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/MESH%20%26%20TUNNELS-TAILSCALE%20%7C%20ZEROTIER%20%7C%20NGROK-4f46e5?style=for-the-badge&labelColor=1f2937" />
+</p>
 
-#### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Programming languages
 
-#### Web, Backend & Mobile
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,js,mysql" alt="Programming Languages" />
+</p>
 
-#### Cloud, Homelab & Networking
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_/_VPS-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![ZeroTier](https://img.shields.io/badge/ZeroTier-FFB400?style=for-the-badge&logo=zerotier&logoColor=black)
-![Ngrok](https://img.shields.io/badge/Ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
-![Networking](https://img.shields.io/badge/TCP%2FIP_•_DNS_•_DHCP_•_FTTB-0F172A?style=for-the-badge)
+### Web and app development
 
-#### Hardware & Embedded
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![PC Hardware](https://img.shields.io/badge/PC_Assembly_%26_Diagnostics-334155?style=for-the-badge)
-![IoT Sensors](https://img.shields.io/badge/Environmental_%26_Proximity_Sensors-1E293B?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,react" alt="Web and App Development" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/MOBILE-EXPO%20GO%20%2F%20REACT%20NATIVE-4f46e5?style=for-the-badge&logo=expo&logoColor=white&labelColor=1f2937" />
+</p>
 
----
+### Hardware & embedded systems
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/MICROCONTROLLERS-ESP32%20%26%20SENSORS-4f46e5?style=for-the-badge&logo=espressif&logoColor=white&labelColor=1f2937" />
+  <img src="https://img.shields.io/badge/SYSTEMS-PC%20HARDWARE%20%26%20ASSEMBLY-4f46e5?style=for-the-badge&labelColor=1f2937" />
+</p>
+
+## Community & continuous learning
+
+Everything I build stems from curiosity, experimentation, and the drive to connect low-level hardware knowledge with modern software and cloud infrastructure. Alongside my Computer Science studies, I actively participate in **GDG (Google Developer Groups)** sessions and follow technical learning tracks focused on **Oracle Cloud Infrastructure (OCI)** and **Artificial Intelligence**. 
+
+Whether I'm configuring network routes for a self-hosted server, assembling a desktop rig, or prototyping a sensor circuit from scratch, I'm always looking for the next technical rabbit hole to explore.
+
+## Hang out & connect
+
+Want to talk about homelabs, PC builds, embedded systems, code, or gaming? Feel free to hop into my Discord server or check out my repositories:
+
+| I want to | Where to go |
+| :--- | :--- |
+| Join the community or chat in real time | [Discord — Shirou Stash](https://discord.me/shirou-stash) |
+| Check out my code & technical experiments | [GitHub — @AlanMarskerman](https://github.com/AlanMarskerman) |
+
+<p align="center">
+  <i>🐺 Big N' Bad • 🇧🇷🇺🇸 • 💻 Code | Science Of Computing</i>
+</p>
 
 <div align="center">
-  <sub><i>"Building from bare-metal hardware up to the cloud."</i></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3730a3,100:4f46e5&height=100&section=footer" width="100%" />
 </div>
